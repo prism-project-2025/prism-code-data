@@ -25,10 +25,10 @@ This repository contains the source code, data and supplementary plots for the p
    conda activate JI_env
    ```
    *(Note: The exported `JI_env.yml` contains platform-specific build strings for Linux aarch64. On other platforms, you may need to install the core packages manually.)*
-3. Run `[main script]` to reproduce the figures.
+3. Run `main.py` to reproduce the figures.
 
 ## Citation
-If you use this material, please cite the paper and the archived version on Zenodo: https://doi.org/10.5281/zenodo.XXXXXXX
+If you use this material, please cite the paper. A permanent Zenodo DOI will be added here after the first release.
 
 ## License
 - **Source code** (`code/`): [MIT License](LICENSE)
